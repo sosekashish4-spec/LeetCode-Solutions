@@ -468,6 +468,7 @@
 | [0802-find-eventual-safe-states](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
+| [1302-deepest-leaves-sum](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1302-deepest-leaves-sum) |
 | [1631-path-with-minimum-effort](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/2596-check-knight-tour-configuration) |
@@ -519,6 +520,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
+| [1302-deepest-leaves-sum](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1302-deepest-leaves-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -541,6 +543,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
+| [1302-deepest-leaves-sum](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1302-deepest-leaves-sum) |
 | [1631-path-with-minimum-effort](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/2596-check-knight-tour-configuration) |
@@ -573,6 +576,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
+| [1302-deepest-leaves-sum](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1302-deepest-leaves-sum) |
 ## DP on Trees
 |  |
 | ------- |
