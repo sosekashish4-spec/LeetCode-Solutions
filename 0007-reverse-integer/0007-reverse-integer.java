@@ -1,7 +1,5 @@
 class Solution {
-    public int reverse(int x) {
-        Stack<Integer>st=new Stack<>();
-        Stack<Integer>stc=new Stack<>();
+    public int reverse(int x) { 
         int n=x;
         int m=0;
         while(n!=0){
