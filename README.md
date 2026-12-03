@@ -338,6 +338,7 @@
 | [0520-detect-capital](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0520-detect-capital) |
 | [0709-to-lower-case](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
+| [0796-rotate-string](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0796-rotate-string) |
 | [0859-buddy-strings](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1678-goal-parser-interpretation](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1678-goal-parser-interpretation) |
@@ -747,4 +748,8 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
