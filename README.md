@@ -127,6 +127,7 @@
 | [0704-binary-search](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 | [0867-transpose-matrix](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
@@ -324,6 +325,7 @@
 | [0011-container-with-most-water](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0561-array-partition) |
+| [0860-lemonade-change](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 | [0881-boats-to-save-people](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 ## String
