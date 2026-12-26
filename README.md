@@ -135,6 +135,7 @@
 | [0912-sort-an-array](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0912-sort-an-array) |
 | [0946-validate-stack-sequences](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0946-validate-stack-sequences) |
 | [0977-squares-of-a-sorted-array](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1046-last-stone-weight](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1200-minimum-absolute-difference) |
@@ -240,6 +241,7 @@
 | [0905-sort-array-by-parity](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1051-height-checker](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1200-minimum-absolute-difference) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -328,6 +330,7 @@
 | [0860-lemonade-change](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 | [0881-boats-to-save-people](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/sosekashish4-spec/LeetCode-Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## String
 |  |
 | ------- |
